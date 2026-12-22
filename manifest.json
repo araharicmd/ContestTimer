@@ -1,0 +1,16 @@
+﻿{
+	"name": "賞レースタイマー",
+	"short_name": "賞レースタイマー",
+	"start_url": "./",
+	"display": "standalone",
+	"background_color": "#1a1d21",
+	"theme_color": "#1a1d21",
+	"description": "賞レース用タイマー",
+	"icons": [
+		{
+			"src": "apple-touch-icon.png",
+			"sizes": "192x192",
+			"type": "image/png"
+		}
+	]
+}
